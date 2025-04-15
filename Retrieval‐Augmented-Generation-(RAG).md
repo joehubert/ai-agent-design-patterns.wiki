@@ -34,7 +34,7 @@ Use the RAG pattern when:
 - Implementing solutions where hallucinations would pose significant risks
 
 ## Structure
-
+```mermaid
 graph TD
     %% Components
     KS[Knowledge Source<br/>External Repositories] 
@@ -93,6 +93,7 @@ graph TD
     class OptComp optional
     style ReqFlow stroke:#666,stroke-width:2px
     style BgProc stroke-dasharray: 5 5
+```
 
 ## Components
 - **Knowledge Source**: External repositories containing factual information (documents, databases, APIs, etc.)
