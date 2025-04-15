@@ -1,5 +1,5 @@
 ## Classification
-[Core Processing Patterns](core-processing)
+[Core Processing Pattern](Core-Processing-Patterns)
 
 ## Intent
 A technique that guides Large Language Models (LLMs) to show their reasoning process step by step, leading to more reliable outcomes for complex tasks by explicitly breaking down the thought process into sequential, interconnected steps.
