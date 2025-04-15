@@ -35,64 +35,27 @@ Use the RAG pattern when:
 
 ## Structure
 ```mermaid
-graph TD
-    %% Components
-    KS[Knowledge Source<br/>External Repositories] 
-    CH[Chunker<br/>Document Segmentation]
-    EM[Embedding Model<br/>Vector Representation]
-    VD[Vector Database<br/>Similarity Search]
-    QA[Query Analyzer<br/>Query Optimization]
-    RT[Retriever<br/>Information Extraction]
-    CB[Context Builder<br/>Prompt Augmentation]
-    GN[Generator LLM<br/>Response Production]
-    CM[Citation Manager<br/>Source Attribution]
-    UI[User Interface<br/>User Interaction]
+flowchart LR
+    User((User))
+    KB[(Knowledge Base)]
+    Retriever[Retriever]
+    LLM[LLM]
     
-    %% Styling
-    classDef core fill:#BBDEFB,stroke:#1976D2,stroke-width:2px
-    classDef optional fill:#E1BEE7,stroke:#8E24AA,stroke-width:2px
-    classDef knowledge fill:#B3E5FC,stroke:#0288D1,stroke-width:2px
-    classDef process fill:#C8E6C9,stroke:#388E3C,stroke-width:2px
-    classDef retrieval fill:#B2DFDB,stroke:#00796B,stroke-width:2px
-    classDef analysis fill:#FFCCBC,stroke:#E64A19,stroke-width:2px
+    User -->|1. Query| Retriever
+    Retriever -->|2. Find Similar Content| KB
+    KB -->|3. Relevant Information| Retriever
+    Retriever -->|4. Query + Context| LLM
+    LLM -->|5. Grounded Response| User
     
-    %% Ingestion Pipeline Connections
-    KS -.-> |Ingest| CH
-    CH -.-> |Chunk| EM
-    EM -.-> |Store| VD
+    classDef user fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
+    classDef kb fill:#e8f5e9,stroke:#388e3c,stroke-width:2px
+    classDef retriever fill:#e1f5fe,stroke:#0288d1,stroke-width:2px
+    classDef llm fill:#fff8e1,stroke:#ffa000,stroke-width:2px
     
-    %% Retrieval/Generation Pipeline Connections
-    QA --> |Optimize| RT
-    RT --> |Process| RT
-    RT <-.-> |Search| VD
-    RT --> |Retrieve| CB
-    CB --> |Augment| GN
-    GN --> CM
-    CM --> |Cite| UI
-    UI --> |Query| QA
-    
-    %% Apply styles
-    class KS knowledge
-    class CH,EM process
-    class VD core
-    class QA analysis
-    class RT retrieval
-    class CB core
-    class GN core
-    class CM,UI optional
-    
-    %% Legend
-    subgraph Legend
-        CoreComp[Core Components]
-        OptComp[Optional Components]
-        ReqFlow[Required Flow]
-        BgProc[Background Process]
-    end
-    
-    class CoreComp core
-    class OptComp optional
-    style ReqFlow stroke:#666,stroke-width:2px
-    style BgProc stroke-dasharray: 5 5
+    class User user
+    class KB kb
+    class Retriever retriever
+    class LLM llm
 ```
 
 ## Components
