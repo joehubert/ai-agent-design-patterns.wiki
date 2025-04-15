@@ -6,10 +6,10 @@ to do...
 
 [Router Pattern](Router=Pattern)
 
-[Planner](Planner=Pattern)
+[Planner Pattern](Planner=Pattern)
 
-[Tool Use](Tool-Use=Pattern)
+[Tool Use Pattern](Tool-Use=Pattern)
 
-[Multi-Agent](Multi-Agent=Pattern)
+[Multi-Agent Pattern](Multi-Agent=Pattern)
 
-[Hierarchical Task Decomposition](Hierarchical-Task-Decomposition=Pattern)
+[Hierarchical Task Decomposition Pattern](Hierarchical-Task-Decomposition=Pattern)
