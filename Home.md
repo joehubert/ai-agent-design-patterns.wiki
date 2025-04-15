@@ -1,11 +1,22 @@
 # Introduction
-To do...
+
+In the rapidly evolving field of artificial intelligence, we are witnessing the emergence of a new class of applications—agentic AI systems that can reason, plan, and take actions to accomplish complex tasks. Just as object-oriented software development matured through the identification and codification of design patterns, the field of agentic AI is now reaching a stage where recurring architectural and behavioral patterns are becoming apparent.
+
+This book aims to catalog, describe, and analyze these emerging design patterns for agentic AI applications. Drawing inspiration from the seminal work "Design Patterns: Elements of Reusable Object-Oriented Software" by Gamma, Helm, Johnson, and Vlissides (the "Gang of Four"), we have adopted a similarly structured approach to documenting these patterns. Our goal is to provide AI practitioners, researchers, and developers with a common vocabulary and a set of proven solutions to recurring problems in the design and implementation of agentic systems.
+
+## Why Design Patterns for Agentic AI?
+
+Agentic AI applications present unique challenges that traditional software design patterns do not fully address. These systems must balance autonomy with safety, handle uncertainty and incomplete information, collaborate effectively with humans, and maintain transparency in their decision-making processes. The patterns in this book emerge from practical experience building and deploying such systems, offering insights into how to tackle these challenges effectively.
+
+## The Collaborative Nature of This Project
+
+This book is conceived as a living document that will evolve through the contributions of the AI community. As agentic AI continues to advance, new patterns will emerge, and existing patterns will be refined. We invite practitioners to contribute their experiences, insights, and critiques to help build a comprehensive resource that reflects the collective wisdom of the field.
 
 # Pattern Definition Template
 
-This is the format...
+Each pattern in this collection follows a consistent format defined by the content below:
 
-# [Pattern Name]
+The pattern name will be indicated in the page title.
 
 ## Classification
 [Indicate whether the pattern is Core Processing, Architectural, Efficiency, Memory Management, Safety, Human Collaboration, Orchestration, Explainability, or Resilience pattern]
@@ -85,4 +96,4 @@ Other patterns that:
 
 # All Patterns
 
-Go to the [Overview of Patterns](Overview-of-Patterns) page...
+Go to the [Overview of Patterns](Overview-of-Patterns) page to see an overview of the categories of the design patterns.
