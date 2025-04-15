@@ -1,5 +1,6 @@
 ## Classification
-[Architectural Patterns](Architectural Patterns)
+
+[Architectural Patterns](Architectural-Patterns)
 
 ## Intent
 The Router pattern analyzes incoming requests to determine their intent and directs them to specialized agents, tools, or workflows based on request classification, ensuring that each request is handled by the most appropriate component in an agentic AI system.
