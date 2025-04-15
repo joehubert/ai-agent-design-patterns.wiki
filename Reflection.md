@@ -1,5 +1,5 @@
 ## Classification
-Core Processing Pattern
+[Core Processing Pattern](core-processing)
 
 ## Intent
 The Reflection pattern implements explicit introspection steps where AI agents evaluate their own reasoning, identify flaws, and refine their approach before finalizing responses, leading to higher quality outputs and reduced errors.
