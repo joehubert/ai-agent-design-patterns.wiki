@@ -4,12 +4,12 @@ to do...
 
 # Patterns
 
-[Router Pattern](Router=Pattern)
+[Router](Router)
 
-[Planner Pattern](Planner=Pattern)
+[Planner](Planner)
 
-[Tool Use Pattern](Tool-Use=Pattern)
+[Tool Use](Tool-Use)
 
-[Multi-Agent Pattern](Multi-Agent=Pattern)
+[Multi-Agent](Multi-Agent)
 
-[Hierarchical Task Decomposition Pattern](Hierarchical-Task-Decomposition=Pattern)
+[Hierarchical Task Decomposition](Hierarchical-Task-Decomposition)
