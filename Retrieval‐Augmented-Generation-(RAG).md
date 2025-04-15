@@ -44,7 +44,7 @@ graph TD
     QA[Query Analyzer<br/>Query Optimization]
     RT[Retriever<br/>Information Extraction]
     CB[Context Builder<br/>Prompt Augmentation]
-    GN[Generator (LLM)<br/>Response Production]
+    GN[Generator LLM<br/>Response Production]
     CM[Citation Manager<br/>Source Attribution]
     UI[User Interface<br/>User Interaction]
     
