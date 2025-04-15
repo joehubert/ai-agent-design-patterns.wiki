@@ -3,6 +3,6 @@
 # Patterns
 [Graceful Degradation](Graceful-Degradation)
 
-[Error Recovery Strategies](Error-Recovery-strategies)
+[Error Recovery Strategies](Error-Recovery-Strategies)
 
 [Rate Limiting and Throttling](Rate-Limiting-and-Throttling)
