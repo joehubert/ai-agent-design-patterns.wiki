@@ -2,11 +2,11 @@
 
 # Patterns
 
-[Retrieval-Augmented Generation (RAG)](retrieval-augmented-generation)
+[Retrieval-Augmented Generation (RAG)]
 
-[Chain-of-Thought Prompting](chain-of-thought-prompting)
+[Chain-of-Thought Prompting]
 
-[ReAct (Reasoning + Acting)](react)
+[ReAct (Reasoning + Acting)]
 
-[Reflection](reflection)
+[Reflection]
 
