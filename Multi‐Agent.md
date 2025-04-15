@@ -1,5 +1,5 @@
 ## Classification
-Architectural Pattern
+[Architectural Pattern](Architectural-Patterns)
 
 ## Intent
 To create a collaborative system of multiple specialized LLM agents that work together to solve complex problems by leveraging different roles, expertise areas, or perspectives, resulting in more comprehensive, balanced, and higher-quality outcomes than would be possible with a single agent.
