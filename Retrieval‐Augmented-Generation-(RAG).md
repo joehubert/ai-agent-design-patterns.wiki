@@ -1,5 +1,5 @@
 ## Classification
-[Core Processing Pattern](core-processing)
+[Core Processing Pattern](Core Processing Patterns)
 
 ## Intent
 To enhance Large Language Model (LLM) outputs by integrating external knowledge sources during generation, thus grounding responses in factual information and reducing hallucinations.
