@@ -1,5 +1,5 @@
 ## Classification
-Human Collaboration Pattern
+[Human Collaboration Pattern](Human-Collaboration-Patterns)
 
 ## Intent
 To establish a structured process for humans to evaluate, correct, and improve AI agent outputs through explicit feedback loops, enhancing the quality and accuracy of results while maintaining human oversight.
