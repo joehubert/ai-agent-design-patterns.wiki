@@ -1,6 +1,6 @@
 # Introduction
 
-In the rapidly evolving field of artificial intelligence, we are witnessing the emergence of a new class of applications—agentic AI systems that can reason, plan, and take actions to accomplish complex tasks. Just as object-oriented software development matured through the identification and codification of design patterns, the field of agentic AI is now reaching a stage where recurring architectural and behavioral patterns are becoming apparent.
+In the rapidly evolving field of artificial intelligence, we are witnessing the emergence of a new class of applications—agentic AI systems that can reason, plan, and take actions to accomplish complex tasks. Just as object-oriented software development matured through the identification and codification of design patterns, the field of agentic AI is now reaching a stage where recurring architectural and behavioral patterns are becoming apparent and necessary.
 
 This book aims to catalog, describe, and analyze these emerging design patterns for agentic AI applications. Drawing inspiration from the seminal work "Design Patterns: Elements of Reusable Object-Oriented Software" by Gamma, Helm, Johnson, and Vlissides (the "Gang of Four"), we have adopted a similarly structured approach to documenting these patterns. Our goal is to provide AI practitioners, researchers, and developers with a common vocabulary and a set of proven solutions to recurring problems in the design and implementation of agentic systems.
 
