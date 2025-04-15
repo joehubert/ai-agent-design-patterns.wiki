@@ -1,4 +1,3 @@
-
 ## Classification
 [Core Processing Pattern](core-processing)
 
@@ -119,7 +118,7 @@ For dynamic knowledge bases, additional background processes include:
    - Create monitoring systems for retrieval quality
 
 ## Code Examples
-To do...
+[To do...](../../tree/main/core-processing/retrieval-augmented-generation)
 
 ## Variations
 - **Hybrid RAG**: Combines dense vector retrieval with traditional keyword search for improved recall
