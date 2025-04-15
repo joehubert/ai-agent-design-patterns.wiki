@@ -3,15 +3,15 @@
 
 # Categories
 
-[Core Processing Patterns](core-processing)
+[Core Processing Patterns](Core-Processing-Patterns)
 
-[Architectural Patterns](architectural)
+[Architectural Patterns](Architectural-Patterns)
 
-[Efficiency Patterns](efficiency)
+[Efficiency Patterns](Efficiency-Patterns)
 
-[Memory Management Patterns](memory-management)
+[Memory Management Patterns](Memory-Management-Patterns)
 
-[Safety Patterns](safety)
+[Safety Patterns](Safety-Patterns)
 
 [Human Collaboration Patterns](human-collaboration)
 
