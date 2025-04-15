@@ -4,6 +4,8 @@ In the rapidly evolving field of artificial intelligence, we are witnessing the 
 
 This book aims to catalog, describe, and analyze these emerging design patterns for agentic AI applications. Drawing inspiration from the seminal work "Design Patterns: Elements of Reusable Object-Oriented Software" by Gamma, Helm, Johnson, and Vlissides (the "Gang of Four"), we have adopted a similarly structured approach to documenting these patterns. Our goal is to provide AI practitioners, researchers, and developers with a common vocabulary and a set of proven solutions to recurring problems in the design and implementation of agentic systems.
 
+See the [Overview of Patterns](Overview-of-Patterns) page for a list of pattern categories and links to individual design patterns.
+
 ## Why Design Patterns for Agentic AI?
 
 Agentic AI applications present unique challenges that traditional software design patterns do not fully address. These systems must balance autonomy with safety, handle uncertainty and incomplete information, collaborate effectively with humans, and maintain transparency in their decision-making processes. The patterns in this book emerge from practical experience building and deploying such systems, offering insights into how to tackle these challenges effectively.
