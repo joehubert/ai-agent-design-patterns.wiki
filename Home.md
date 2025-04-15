@@ -2,7 +2,7 @@
 
 In the rapidly evolving field of artificial intelligence, we are witnessing the emergence of a new class of applications—agentic AI systems that can reason, plan, and take actions to accomplish complex tasks. Just as object-oriented software development matured through the identification and codification of design patterns, the field of agentic AI is now reaching a stage where recurring architectural and behavioral patterns are becoming apparent and necessary.
 
-This book aims to catalog, describe, and analyze these emerging design patterns for agentic AI applications. Drawing inspiration from the seminal work "Design Patterns: Elements of Reusable Object-Oriented Software" by Gamma, Helm, Johnson, and Vlissides (the "Gang of Four"), we have adopted a similarly structured approach to documenting these patterns. Our goal is to provide AI practitioners, researchers, and developers with a common vocabulary and a set of proven solutions to recurring problems in the design and implementation of agentic systems.
+This project aims to catalog, describe, and analyze these emerging design patterns for agentic AI applications. Drawing inspiration from the seminal work "Design Patterns: Elements of Reusable Object-Oriented Software" by Gamma, Helm, Johnson, and Vlissides (the "Gang of Four"), we have adopted a similarly structured approach to documenting these patterns. Our goal is to provide AI practitioners, researchers, and developers with a common vocabulary and a set of proven solutions to recurring problems in the design and implementation of agentic systems.
 
 See the [Overview of Patterns](Overview-of-Patterns) page for a list of pattern categories and links to individual design patterns.
 
@@ -12,7 +12,7 @@ Agentic AI applications present unique challenges that traditional software desi
 
 ## The Collaborative Nature of This Project
 
-This book is conceived as a living document that will evolve through the contributions of the AI community. As agentic AI continues to advance, new patterns will emerge, and existing patterns will be refined. We invite practitioners to contribute their experiences, insights, and critiques to help build a comprehensive resource that reflects the collective wisdom of the field.
+This project is conceived as a living document that will evolve through the contributions of the AI community. As agentic AI continues to advance, new patterns will emerge, and existing patterns will be refined. We invite practitioners to contribute their experiences, insights, and critiques to help build a comprehensive resource that reflects the collective wisdom of the field.
 
 Design pattern samples are managed in the [accompanying repo](..).
 
