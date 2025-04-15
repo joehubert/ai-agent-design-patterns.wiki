@@ -15,10 +15,10 @@ To do...
 
 [Safety Patterns](Safety-Patterns)
 
-[Human Collaboration Patterns](human-collaboration)
+[Human Collaboration Patterns](Human-Collaboration-Patterns)
 
-[Orchestration Patterns](orchestration)
+[Orchestration Patterns](Orchestration-Patterns)
 
-[Explainability Patterns](explainability)
+[Explainability Patterns](Explainability-Patterns)
 
-[Resilience Patterns](resilience)
+[Resilience Patterns](Resilience-Patterns)
