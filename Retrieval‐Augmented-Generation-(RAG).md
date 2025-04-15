@@ -1,4 +1,3 @@
-# Retrieval-Augmented Generation (RAG)
 
 ## Classification
 [Core Processing Pattern](core-processing)
