@@ -1,5 +1,5 @@
 ## Classification
-[Human Collaboration Pattern](Human-Collaboration-Pattern)
+[Human Collaboration Pattern](Human-Collaboration-Patterns)
 
 ## Intent
 A pattern that automatically routes uncertain or high-risk decisions to human experts based on the agent's confidence scores, ensuring appropriate human oversight while maximizing automation for routine tasks.
