@@ -14,6 +14,8 @@ Agentic AI applications present unique challenges that traditional software desi
 
 This book is conceived as a living document that will evolve through the contributions of the AI community. As agentic AI continues to advance, new patterns will emerge, and existing patterns will be refined. We invite practitioners to contribute their experiences, insights, and critiques to help build a comprehensive resource that reflects the collective wisdom of the field.
 
+Design pattern samples are managed in the [accompanying repo](..).
+
 # Pattern Definition Template
 
 Each pattern in this collection follows a consistent format defined by the content below:
