@@ -1,5 +1,5 @@
 ## Classification
-[Core Processing Pattern](core-processing)
+[Core Processing Pattern](Core-Processing-Patterns)
 
 ## Intent
 ReAct interleaves reasoning steps with action steps to create a structured approach for solving complex problems. It enables LLM agents to think critically about their next move, execute that move, observe the results, and refine their approach based on those observations in an iterative process.
