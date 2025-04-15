@@ -6,7 +6,7 @@
 
 [Output Filtering](Output-Filtering)
 
-[Constitutions and Principles](Constitutions-0and-Principles)
+[Constitutions and Principles](Constitutions-and-Principles)
 
 [Sandboxing](Sandboxing)
 
