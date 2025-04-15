@@ -1,5 +1,5 @@
 ## Classification
-Explainability Pattern
+[Explainability Pattern](Explainability-Patterns)
 
 ## Intent
 To maintain comprehensive audit logs of agent decisions and their justifications to provide accountability, enable debugging, and build user trust through documented decision-making processes.
