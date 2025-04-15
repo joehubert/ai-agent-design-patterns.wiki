@@ -41,11 +41,11 @@ flowchart LR
     Retriever[Retriever]
     LLM[LLM]
     
-    User -- "1. Query" --> Retriever
-    Retriever -- "2. Search" --> KB
-    KB -- "3. Results" --> Retriever
-    Retriever -- "4. Augmented Prompt" --> LLM
-    LLM -- "5. Response" --> User
+    User -- "(1) Query" --> Retriever
+    Retriever -- "(2) Search" --> KB
+    KB -- "(3) Results" --> Retriever
+    Retriever -- "(4) Augmented Prompt" --> LLM
+    LLM -- "(5) Response" --> User
     
     classDef user fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
     classDef kb fill:#e8f5e9,stroke:#388e3c,stroke-width:2px
