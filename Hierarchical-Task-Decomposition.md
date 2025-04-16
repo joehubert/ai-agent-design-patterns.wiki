@@ -174,11 +174,11 @@ Other patterns that:
 
 - **[Router](Router)**: Used to direct sub-tasks to appropriate specialized agents based on task classification.
 
-- **[Multi-Agent](Multi%2DAgent)**: Hierarchical Task Decomposition can be viewed as a structured approach to multi-agent collaboration.
+- **[Multi-Agent](Multi‐Agent)**: Hierarchical Task Decomposition can be viewed as a structured approach to multi-agent collaboration.
 
 - **[ReAct](ReAct-(Reasoning---Acting))** (Reasoning + Acting): May be used by individual agents within the hierarchy to solve their assigned sub-tasks.
 
-- **[Chain-of-Thought Prompting](Chain%2Dof%2DThought%2DPrompting)**: Often employed by specialized agents to solve their particular sub-tasks with explicit reasoning.
+- **[Chain-of-Thought Prompting](Chain‐of‐Thought-Prompting)**: Often employed by specialized agents to solve their particular sub-tasks with explicit reasoning.
 
 - **[Reflection](Reflection)**: Can be integrated at each level of the hierarchy to evaluate and refine approaches.
 
