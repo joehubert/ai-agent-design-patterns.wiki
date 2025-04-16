@@ -161,9 +161,9 @@ For dynamic knowledge bases, additional background processes include:
 - **Financial Analysis Tools**: Investment platforms use RAG to combine historical market data with current news for investment insights
 
 ## Related Patterns
-- **[Chain-of-Thought Prompting](Chain-of-Thought-Prompting)**: Often combined with RAG to improve reasoning with retrieved information
+- **[Chain-of-Thought Prompting](Chain‐of‐Thought-Prompting)**: Often combined with RAG to improve reasoning with retrieved information
 - **[Semantic Caching](Semantic-Caching)**: Frequently used to optimize RAG systems by storing previous retrievals
-- **[Multi-Agent Systems](Multi-Agent)**: May use RAG to provide specialized agents with domain-specific knowledge
+- **[Multi-Agent Systems](Multi‐Agent)**: May use RAG to provide specialized agents with domain-specific knowledge
 - **[Reflection](Reflection)**: Can be integrated with RAG to evaluate information needs and retrieval quality
 - **[Fallback Chains](Fallback-Chains)**: Useful for implementing graceful degradation when retrieval fails
 - **[Output Filtering](Output-Filtering)**: Commonly paired with RAG to verify that generated content accurately represents retrieved information
