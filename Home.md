@@ -1,3 +1,5 @@
+> Disclaimer: Chatbots/AI was used extensively to generate the content of this project. That decision allowed for quick and comprehensive coverage of the topics. The goal of the project is to support understanding of agentic AI design patterns and provide an opportunity for collaboration and thought-sharing on these ideas.
+
 # Introduction
 
 In the rapidly evolving field of artificial intelligence, we are witnessing the emergence of a new class of applications—agentic AI systems that can reason, plan, and take actions to accomplish complex tasks. Just as object-oriented software development matured through the identification and codification of design patterns, the field of agentic AI is now reaching a stage where recurring architectural and behavioral patterns are becoming apparent and necessary.
