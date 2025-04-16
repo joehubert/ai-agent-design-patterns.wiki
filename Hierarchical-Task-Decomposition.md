@@ -170,16 +170,16 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Planner**: Often used to create the initial decomposition and dependencies in the task hierarchy.
+- **[Planner](Planner)**: Often used to create the initial decomposition and dependencies in the task hierarchy.
 
-- **Router**: Used to direct sub-tasks to appropriate specialized agents based on task classification.
+- **[Router](Router)**: Used to direct sub-tasks to appropriate specialized agents based on task classification.
 
-- **Multi-Agent**: Hierarchical Task Decomposition can be viewed as a structured approach to multi-agent collaboration.
+- **[Multi-Agent](Multi%2DAgent)**: Hierarchical Task Decomposition can be viewed as a structured approach to multi-agent collaboration.
 
-- **ReAct** (Reasoning + Acting): May be used by individual agents within the hierarchy to solve their assigned sub-tasks.
+- **[ReAct](ReAct-(Reasoning---Acting))** (Reasoning + Acting): May be used by individual agents within the hierarchy to solve their assigned sub-tasks.
 
-- **Chain-of-Thought Prompting**: Often employed by specialized agents to solve their particular sub-tasks with explicit reasoning.
+- **[Chain-of-Thought Prompting](Chain%2Dof%2DThought%2DPrompting)**: Often employed by specialized agents to solve their particular sub-tasks with explicit reasoning.
 
-- **Reflection**: Can be integrated at each level of the hierarchy to evaluate and refine approaches.
+- **[Reflection](Reflection)**: Can be integrated at each level of the hierarchy to evaluate and refine approaches.
 
-- **Tool Use**: Specialized agents in the hierarchy often leverage external tools to accomplish their sub-tasks.
+- **[Tool Use](Tool-Use)**: Specialized agents in the hierarchy often leverage external tools to accomplish their sub-tasks.
