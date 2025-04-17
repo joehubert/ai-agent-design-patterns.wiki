@@ -1,4 +1,4 @@
-> Disclaimer: AI (chatbots) was used extensively to generate the content of this project. That decision allowed for quick and comprehensive coverage of the topics. The goal of the project is to support understanding of agentic AI design patterns and provide an opportunity for collaboration and thought-sharing on these ideas.
+> Disclaimer: AI was used extensively to generate the content of this project. That decision allowed for quick and comprehensive coverage of the topics. The goal of the project is to support understanding of agentic AI design patterns and provide an opportunity for collaboration and thought-sharing on these ideas.
 
 # Introduction
 
