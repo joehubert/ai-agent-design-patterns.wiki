@@ -42,7 +42,47 @@ Use the ReAct pattern when:
 - Integration with external systems is required
 
 ## Structure
-[To do...](../../tree/main/core-processing/react)
+```mermaid
+flowchart TD
+    Start([Task Received]) --> Init[Initialize ReAct Process]
+    Init --> Reason[Reason About Current State]
+    
+    Reason --> Plan[Plan Next Action]
+    Plan --> Decision{Is Task Complete?}
+    
+    Decision -- Yes --> Synthesize[Synthesize Final Answer]
+    Synthesize --> End([Return Response])
+    
+    Decision -- No --> Execute[Execute Planned Action]
+    Execute --> Observe[Collect Observations]
+    Observe --> UpdateMem[Update Memory & Context]
+    UpdateMem --> Reason
+    
+    subgraph Reasoning Phase
+        Reason
+        Plan
+        Decision
+        Synthesize
+    end
+    
+    subgraph Action Phase
+        Execute
+        Observe
+        UpdateMem
+    end
+    
+    classDef start fill:#bfb,stroke:#333,stroke-width:1px
+    classDef end fill:#fbb,stroke:#333,stroke-width:1px
+    classDef reasoning fill:#f9f,stroke:#333,stroke-width:1px
+    classDef action fill:#bbf,stroke:#333,stroke-width:1px
+    classDef decision fill:#ffd,stroke:#333,stroke-width:1px
+    
+    class Start,Init start
+    class End end
+    class Reason,Plan,Synthesize reasoning
+    class Execute,Observe,UpdateMem action
+    class Decision decision
+```
 
 ## Components
 
@@ -132,7 +172,7 @@ Common pitfalls to avoid:
 - Not handling error states from external tools gracefully
 
 ## Code Examples
-To do...
+[See examples](../tree/main/core-processing/react)
 
 ## Variations
 
