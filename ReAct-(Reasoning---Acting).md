@@ -71,17 +71,17 @@ flowchart TD
         UpdateMem
     end
     
-    classDef start fill:#bfb,stroke:#333,stroke-width:1px
-    classDef end fill:#fbb,stroke:#333,stroke-width:1px
-    classDef reasoning fill:#f9f,stroke:#333,stroke-width:1px
-    classDef action fill:#bbf,stroke:#333,stroke-width:1px
-    classDef decision fill:#ffd,stroke:#333,stroke-width:1px
+    classDef startNode fill:#bfb,stroke:#333,stroke-width:1px
+    classDef endNode fill:#fbb,stroke:#333,stroke-width:1px
+    classDef reasoningNode fill:#f9f,stroke:#333,stroke-width:1px
+    classDef actionNode fill:#bbf,stroke:#333,stroke-width:1px
+    classDef decisionNode fill:#ffd,stroke:#333,stroke-width:1px
     
-    class Start,Init start
-    class End end
-    class Reason,Plan,Synthesize reasoning
-    class Execute,Observe,UpdateMem action
-    class Decision decision
+    class Start,Init startNode
+    class End endNode
+    class Reason,Plan,Synthesize reasoningNode
+    class Execute,Observe,UpdateMem actionNode
+    class Decision decisionNode
 ```
 
 ## Components
