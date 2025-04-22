@@ -140,16 +140,12 @@ Starts with high-level alternative approaches and allows the user to drill down 
 
 - **Educational Tutoring Systems**: Demonstrating multiple approaches to solving a math problem or analyzing a text, helping students understand different methodologies and their applications.
 
+I'll update the Related Patterns section to use markdown links according to your specifications. Here's the transformed content:
+
 ## Related Patterns
-
-- **Process Transparency**: Complements Alternative Exploration by making the entire reasoning process visible, not just the alternatives considered.
-
-- **Decision Trail Recording**: Often used alongside Alternative Exploration to document not just the alternatives considered in the moment but how the exploration of alternatives evolved over time.
-
-- **Interactive Refinement**: Can be paired with Alternative Exploration to allow users to provide feedback on the alternatives presented and refine them collaboratively.
-
-- **Reflection**: Alternative Exploration can be seen as a form of externalized reflection, where the system's self-evaluation of different approaches is made explicit to users.
-
-- **Chain-of-Thought Prompting**: Provides the reasoning structure that can help generate meaningful alternatives and their evaluations.
-
-- **Confidence-Based Human Escalation**: Can use the diversity and evaluation of alternatives to determine when human input might be needed.
+- **[[Process Transparency](https://claude.ai/chat/Process-Transparency)](Process-Transparency)**: Complements Alternative Exploration by making the entire reasoning process visible, not just the alternatives considered.
+- **[[Decision Trail Recording](https://claude.ai/chat/Decision-Trail-Recording)](Decision-Trail-Recording)**: Often used alongside Alternative Exploration to document not just the alternatives considered in the moment but how the exploration of alternatives evolved over time.
+- **[[Interactive Refinement](https://claude.ai/chat/Interactive-Refinement)](Interactive-Refinement)**: Can be paired with Alternative Exploration to allow users to provide feedback on the alternatives presented and refine them collaboratively.
+- **[[Reflection](https://claude.ai/chat/Reflection)](Reflection)**: Alternative Exploration can be seen as a form of externalized reflection, where the system's self-evaluation of different approaches is made explicit to users.
+- **[[Chain-of-Thought Prompting](https://claude.ai/chat/Chain%E2%80%90of%E2%80%90Thought-Prompting)](Chain‐of‐Thought-Prompting)**: Provides the reasoning structure that can help generate meaningful alternatives and their evaluations.
+- **[[Confidence-Based Human Escalation](https://claude.ai/chat/Confidence%E2%80%90Based-Human-Escalation)](Confidence‐Based-Human-Escalation)**: Can use the diversity and evaluation of alternatives to determine when human input might be needed.
