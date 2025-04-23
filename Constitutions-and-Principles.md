@@ -173,16 +173,16 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Input Filtering**: Often used alongside Constitutional Principles to preemptively identify problematic requests.
+- **[Input Filtering](Input-Filtering)**: Often used alongside Constitutional Principles to preemptively identify problematic requests.
 
-- **Output Filtering**: Complements Constitutional Principles by providing a final safety check on generated content.
+- **[Output Filtering](Output-Filtering)**: Complements Constitutional Principles by providing a final safety check on generated content.
 
-- **Reflection**: Enhances Constitutional AI by allowing systems to explicitly reason about their adherence to principles.
+- **[Reflection](Reflection)**: Enhances Constitutional AI by allowing systems to explicitly reason about their adherence to principles.
 
-- **Multi-Agent**: Can implement constitutional principles through specialized agent roles (e.g., dedicated "ethics critic" agents).
+- **[Multi-Agent](Multi‐Agent)**: Can implement constitutional principles through specialized agent roles (e.g., dedicated "ethics critic" agents).
 
-- **Fallback Chains**: Provides alternatives when constitutional constraints prevent fulfilling the original request.
+- **[Fallback Chains](Fallback-Chains)**: Provides alternatives when constitutional constraints prevent fulfilling the original request.
 
-- **Process Transparency**: Makes constitutional reasoning visible to users, improving understanding of system decisions.
+- **[Process Transparency](Process-Transparency)**: Makes constitutional reasoning visible to users, improving understanding of system decisions.
 
-- **Confidence-Based Human Escalation**: Routes ethically complex decisions to human review when constitutional analysis indicates high uncertainty.
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Routes ethically complex decisions to human review when constitutional analysis indicates high uncertainty.

@@ -154,11 +154,11 @@ Adjusts capability levels based on the specific context of the interaction, main
 
 ## Related Patterns
 
-- **Fallback Chains**: Complements Graceful Degradation by providing specific mechanisms for trying alternative processing approaches when primary methods fail.
+- **[Fallback Chains](Fallback-Chains)**: Complements Graceful Degradation by providing specific mechanisms for trying alternative processing approaches when primary methods fail.
 
-- **Complexity-Based Routing**: Often used within a Graceful Degradation strategy to direct requests to appropriate models based on both complexity and current resource availability.
+- **[Complexity-Based Routing](Complexity‐Based-Routing)**: Often used within a Graceful Degradation strategy to direct requests to appropriate models based on both complexity and current resource availability.
 
-- **Semantic Caching**: Provides one mechanism for degradation by serving cached responses during resource constraints.
+- **[Semantic Caching](Semantic-Caching)**: Provides one mechanism for degradation by serving cached responses during resource constraints.
 
 - **Circuit Breaker**: Protects system components from cascading failures by temporarily disabling operations when error rates exceed thresholds, often used alongside Graceful Degradation.
 

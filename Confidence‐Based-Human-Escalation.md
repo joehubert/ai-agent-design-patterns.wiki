@@ -125,8 +125,8 @@ To do...
 - **Legal Document Review**: Contract analysis tools that flag uncertain clauses or high-risk provisions for attorney review
 
 ## Related Patterns
-- **Interactive Refinement**: Often used alongside this pattern to improve agent responses after human review
-- **Feedback Collection and Integration**: Complements this pattern by systematically incorporating human decisions into future training
-- **Decision Trail Recording**: Provides the auditing capability necessary for tracking escalation decisions
-- **Fallback Chains**: May use human escalation as the final fallback when automated approaches fail
-- **Output Filtering**: Often serves as a preliminary screening before confidence-based escalation
+- **[Interactive Refinement](Interactive-Refinement)**: Often used alongside this pattern to improve agent responses after human review
+- **[Feedback Collection and Integration](Feedback-Collection-and-Integration)**: Complements this pattern by systematically incorporating human decisions into future training
+- **[Decision Trail Recording](Decision-Trail-Recording)**: Provides the auditing capability necessary for tracking escalation decisions
+- **[Fallback Chains](Fallback-Chains)**: May use human escalation as the final fallback when automated approaches fail
+- **[Output Filtering](Output-Filtering)**: Often serves as a preliminary screening before confidence-based escalation

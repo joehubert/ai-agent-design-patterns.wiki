@@ -160,12 +160,12 @@ Limits the action space based on user permissions, safety considerations, or res
 
 ## Related Patterns
 
-- **Chain-of-Thought Prompting**: Provides the foundational reasoning capabilities that ReAct builds upon, focusing on explicit step-by-step thinking.
+- **[Chain-of-Thought Prompting](Chain‐of‐Thought-Prompting)**: Provides the foundational reasoning capabilities that ReAct builds upon, focusing on explicit step-by-step thinking.
 
-- **Tool Use Pattern**: Complements ReAct by defining how agents interact with external systems during the action phase.
+- **[Tool Use Pattern](Tool-Use)**: Complements ReAct by defining how agents interact with external systems during the action phase.
 
-- **Reflection Pattern**: Often combined with ReAct to enable self-evaluation of reasoning quality and action effectiveness.
+- **[Reflection Pattern](Reflection)**: Often combined with ReAct to enable self-evaluation of reasoning quality and action effectiveness.
 
-- **Planner Pattern**: Can be used to generate the initial decomposition of a complex task before applying ReAct to each sub-task.
+- **[Planner Pattern](Planner)**: Can be used to generate the initial decomposition of a complex task before applying ReAct to each sub-task.
 
-- **Router Pattern**: May direct different types of tasks to specialized ReAct agents based on the problem domain.
+- **[Router Pattern](Router)**: May direct different types of tasks to specialized ReAct agents based on the problem domain.

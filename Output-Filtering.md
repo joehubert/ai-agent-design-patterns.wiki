@@ -147,10 +147,10 @@ Allowing users to set their own filtering preferences or thresholds, giving them
 
 ## Related Patterns
 
-- **Input Filtering**: Often used in conjunction with Output Filtering to create comprehensive safety systems
-- **Constitutions and Principles**: Provides the foundational rules that inform Output Filtering decisions
-- **Confidence-Based Human Escalation**: Can be triggered when Output Filtering identifies uncertain or high-risk content
-- **Fallback Chains**: Implements alternative processing when primary outputs fail filtering criteria
-- **Process Transparency**: Helps explain to users why certain content might have been filtered or modified
-- **Decision Trail Recording**: Works with Output Filtering to maintain records of what was filtered and why
-- **Reflection**: Can be used to have models evaluate their own outputs before external filtering occurs
+- **[Input Filtering](Input-Filtering)**: Often used in conjunction with Output Filtering to create comprehensive safety systems
+- **[Constitutions and Principles](Constitutions-and-Principles)**: Provides the foundational rules that inform Output Filtering decisions
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Can be triggered when Output Filtering identifies uncertain or high-risk content
+- **[Fallback Chains](Fallback-Chains)**: Implements alternative processing when primary outputs fail filtering criteria
+- **[Process Transparency](Process-Transparency)**: Helps explain to users why certain content might have been filtered or modified
+- **[Decision Trail Recording](Decision-Trail-Recording)**: Works with Output Filtering to maintain records of what was filtered and why
+- **[Reflection](Reflection)**: Can be used to have models evaluate their own outputs before external filtering occurs

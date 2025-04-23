@@ -145,14 +145,14 @@ Shows the reasoning process as it happens rather than just presenting it after c
 
 ## Related Patterns
 
-- **Decision Trail Recording**: Often implemented alongside Process Transparency to maintain historical records of agent decisions.
+- **[Decision Trail Recording](Decision-Trail-Recording)**: Often implemented alongside Process Transparency to maintain historical records of agent decisions.
 
-- **Alternative Exploration**: Complements Process Transparency by focusing specifically on showing different approaches that were considered.
+- **[Alternative Exploration](Alternative-Exploration)**: Complements Process Transparency by focusing specifically on showing different approaches that were considered.
 
-- **Confidence-Based Human Escalation**: Uses transparency insights to determine when to route decisions to human experts.
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Uses transparency insights to determine when to route decisions to human experts.
 
-- **Chain-of-Thought Prompting**: A foundational technique that can be used to implement Process Transparency in LLM-based agents.
+- **[Chain-of-Thought Prompting](Chain‐of‐Thought-Prompting)**: A foundational technique that can be used to implement Process Transparency in LLM-based agents.
 
-- **Interactive Refinement**: Works with transparency features to help humans provide targeted feedback on specific reasoning steps.
+- **[Interactive Refinement](Interactive-Refinement)**: Works with transparency features to help humans provide targeted feedback on specific reasoning steps.
 
-- **Reflection**: Similar introspective approach but focused on self-improvement rather than external explanation.
+- **[Reflection](Reflection)**: Similar introspective approach but focused on self-improvement rather than external explanation.

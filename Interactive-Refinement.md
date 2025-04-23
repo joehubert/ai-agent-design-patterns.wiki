@@ -138,14 +138,14 @@ To do...
 
 ## Related Patterns
 
-- **Confidence-Based Human Escalation**: Complements Interactive Refinement by determining when human input is needed based on AI confidence levels.
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Complements Interactive Refinement by determining when human input is needed based on AI confidence levels.
 
-- **Feedback Collection and Integration**: Often implemented alongside Interactive Refinement to gather and incorporate feedback more systematically over time.
+- **[Feedback Collection and Integration](Feedback-Collection-and-Integration)**: Often implemented alongside Interactive Refinement to gather and incorporate feedback more systematically over time.
 
-- **Process Transparency**: Enhances Interactive Refinement by making the AI's reasoning visible, helping humans provide more targeted feedback.
+- **[Process Transparency](Process-Transparency)**: Enhances Interactive Refinement by making the AI's reasoning visible, helping humans provide more targeted feedback.
 
-- **Decision Trail Recording**: Works with Interactive Refinement to document the refinement history and rationale for changes.
+- **[Decision Trail Recording](Decision-Trail-Recording)**: Works with Interactive Refinement to document the refinement history and rationale for changes.
 
-- **Alternative Exploration**: Can be combined with Interactive Refinement to show users different approaches they might prefer before beginning detailed refinement.
+- **[Alternative Exploration](Alternative-Exploration)**: Can be combined with Interactive Refinement to show users different approaches they might prefer before beginning detailed refinement.
 
-- **Chain-of-Thought Prompting**: Can make the AI's reasoning more transparent during the refinement process, enabling more effective human guidance.
+- **[Chain-of-Thought Prompting](Chain‐of‐Thought-Prompting)**: Can make the AI's reasoning more transparent during the refinement process, enabling more effective human guidance.

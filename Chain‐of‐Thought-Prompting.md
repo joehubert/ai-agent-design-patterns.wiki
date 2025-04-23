@@ -144,8 +144,8 @@ To do...
 
 ## Related Patterns
 
-- **ReAct (Reasoning + Acting)**: Extends Chain-of-Thought by alternating between reasoning steps and external actions
-- **Reflection**: Complements Chain-of-Thought by adding explicit evaluation of the reasoning process
-- **Tool Use**: Often combined with Chain-of-Thought to show reasoning about when and how to use external tools
-- **Hierarchical Task Decomposition**: Uses Chain-of-Thought principles to break down complex tasks into manageable components
-- **Process Transparency**: Chain-of-Thought is a specific implementation of the broader goal of making agent reasoning visible
+- **[ReAct (Reasoning + Acting)](ReAct-(Reasoning---Acting))**: Extends Chain-of-Thought by alternating between reasoning steps and external actions
+- **[Reflection](Reflection)**: Complements Chain-of-Thought by adding explicit evaluation of the reasoning process
+- **[Tool Use](Tool-Use)**: Often combined with Chain-of-Thought to show reasoning about when and how to use external tools
+- **[Hierarchical Task Decomposition](Hierarchical-Task-Decomposition)**: Uses Chain-of-Thought principles to break down complex tasks into manageable components
+- **[Process Transparency](Process-Transparency)**: Chain-of-Thought is a specific implementation of the broader goal of making agent reasoning visible

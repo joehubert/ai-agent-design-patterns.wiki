@@ -197,12 +197,12 @@ Systems that combine structured knowledge representation with vector-based retri
 
 ## Related Patterns
 
-- **Retrieval-Augmented Generation (RAG)**: While RAG typically works with unstructured documents, Declarative Knowledge Bases provide structured facts. The two patterns can be combined for both narrative and factual knowledge retrieval.
+- **[Retrieval-Augmented Generation (RAG)](Retrieval‐Augmented-Generation-(RAG))**: While RAG typically works with unstructured documents, Declarative Knowledge Bases provide structured facts. The two patterns can be combined for both narrative and factual knowledge retrieval.
 
-- **Episodic Memory**: Complements Declarative Knowledge by storing interaction history rather than domain facts. Together they provide both factual and conversational context.
+- **[Episodic Memory](Episodic-Memory)**: Complements Declarative Knowledge by storing interaction history rather than domain facts. Together they provide both factual and conversational context.
 
-- **Reflection**: Agents can use Declarative Knowledge to verify their reasoning against established facts, supporting more accurate self-assessment.
+- **[Reflection](Reflection)**: Agents can use Declarative Knowledge to verify their reasoning against established facts, supporting more accurate self-assessment.
 
-- **Fallback Chains**: When Declarative Knowledge is incomplete, systems can fall back to other knowledge sources or explicitly state knowledge limitations.
+- **[Fallback Chains](Fallback-Chains)**: When Declarative Knowledge is incomplete, systems can fall back to other knowledge sources or explicitly state knowledge limitations.
 
-- **Decision Trail Recording**: Can document which facts from the knowledge base were used in forming responses, supporting auditability.
+- **[Decision Trail Recording](Decision-Trail-Recording)**: Can document which facts from the knowledge base were used in forming responses, supporting auditability.

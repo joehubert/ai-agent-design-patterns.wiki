@@ -141,12 +141,12 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Hierarchical Task Decomposition**: Often used in conjunction with Multi-Agent pattern to break down complex tasks before distributing them to specialized agents.
+- **[Hierarchical Task Decomposition](Hierarchical-Task-Decomposition)**: Often used in conjunction with Multi-Agent pattern to break down complex tasks before distributing them to specialized agents.
   
-- **Router**: Can direct incoming requests to the appropriate specialized agent based on content analysis.
+- **[Router](Router)**: Can direct incoming requests to the appropriate specialized agent based on content analysis.
   
-- **Planner**: May work alongside a Multi-Agent system to coordinate the sequence of operations across multiple specialized agents.
+- **[Planner](Planner)**: May work alongside a Multi-Agent system to coordinate the sequence of operations across multiple specialized agents.
   
-- **Reflection**: Individual agents within a Multi-Agent system often use reflection to improve their outputs before sharing with other agents.
+- **[Reflection](Reflection)**: Individual agents within a Multi-Agent system often use reflection to improve their outputs before sharing with other agents.
   
-- **Episodic Memory**: Provides critical context maintenance across multiple agent interactions within a collaborative workflow.
+- **[Episodic Memory](Episodic-Memory)**: Provides critical context maintenance across multiple agent interactions within a collaborative workflow.

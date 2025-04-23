@@ -179,9 +179,9 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Output Filtering**: Complements Input Filtering by applying safety checks after LLM generation but before presenting to users
-- **Sandboxing**: Often used together with Input Filtering to provide layered protection for AI systems
-- **Constitutions and Principles**: Provides internal guardrails that complement external input filtering
-- **Tool Usage Permission Systems**: Works alongside Input Filtering to control access to sensitive capabilities
-- **Router Pattern**: May incorporate Input Filtering to make routing decisions based on content safety
-- **Confidence-Based Human Escalation**: Often triggered by Input Filtering when content falls into uncertain categories
+- **[Output Filtering](Output-Filtering)**: Complements Input Filtering by applying safety checks after LLM generation but before presenting to users
+- **[Sandboxing](Sandboxing)**: Often used together with Input Filtering to provide layered protection for AI systems
+- **[Constitutions and Principles](Constitutions-and-Principles)**: Provides internal guardrails that complement external input filtering
+- **[Tool Usage Permission Systems](Tool-Usage-Permission-Systems)**: Works alongside Input Filtering to control access to sensitive capabilities
+- **[Router Pattern](Router)**: May incorporate Input Filtering to make routing decisions based on content safety
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Often triggered by Input Filtering when content falls into uncertain categories

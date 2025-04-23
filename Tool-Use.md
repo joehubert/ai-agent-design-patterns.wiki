@@ -119,10 +119,10 @@ To do...
 - HuggingFace's PEFT for fine-tuning models with tool-use capabilities
 
 ## Related Patterns
-- **Router Pattern**: Often used to determine when to invoke tools versus direct LLM responses
-- **ReAct Pattern**: Combines reasoning steps with tool use actions in a structured format
-- **Planner Pattern**: Can coordinate complex sequences of tool usage
-- **Chain-of-Thought**: Helps LLMs reason about when and how to use tools effectively
-- **Fallback Chains**: Provides alternative approaches when primary tool usage fails
-- **Tool Usage Permission Systems**: Adds security and verification layers to tool use
-- **Sandboxing**: Contains potential risks when executing tool operations
+- **[Router Pattern](Router)**: Often used to determine when to invoke tools versus direct LLM responses
+- **[ReAct Pattern](ReAct-(Reasoning---Acting))**: Combines reasoning steps with tool use actions in a structured format
+- **[Planner Pattern](Planner)**: Can coordinate complex sequences of tool usage
+- **[Chain-of-Thought](Chain‐of‐Thought-Prompting)**: Helps LLMs reason about when and how to use tools effectively
+- **[Fallback Chains](Fallback-Chains)**: Provides alternative approaches when primary tool usage fails
+- **[Tool Usage Permission Systems](Tool-Usage-Permission-Systems)**: Adds security and verification layers to tool use
+- **[Sandboxing](Sandboxing)**: Contains potential risks when executing tool operations

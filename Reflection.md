@@ -100,9 +100,9 @@ Common pitfalls:
 - Research tools like Elicit.org use reflection to improve the quality of research summaries and analyses
 
 ## Related Patterns
-- **Chain-of-Thought Prompting**: Often used before reflection to generate the initial detailed reasoning
-- **ReAct**: Combines reasoning with action steps that can include reflection phases
-- **Multi-Agent**: Can implement dedicated critic agents focused solely on reflection
-- **Constitutions and Principles**: Provides guidelines that reflection processes can check responses against
-- **Decision Trail Recording**: Preserves the reflection process for transparency and debugging
-- **Alternative Exploration**: Often used within reflection to consider different possible approaches
+- **[Chain-of-Thought Prompting](Chain‐of‐Thought-Prompting)**: Often used before reflection to generate the initial detailed reasoning
+- **[ReAct](ReAct-(Reasoning---Acting))**: Combines reasoning with action steps that can include reflection phases
+- **[Multi-Agent](Multi‐Agent)**: Can implement dedicated critic agents focused solely on reflection
+- **[Constitutions and Principles](Constitutions-and-Principles)**: Provides guidelines that reflection processes can check responses against
+- **[Decision Trail Recording](Decision-Trail-Recording)**: Preserves the reflection process for transparency and debugging
+- **[Alternative Exploration](Alternative-Exploration)**: Often used within reflection to consider different possible approaches

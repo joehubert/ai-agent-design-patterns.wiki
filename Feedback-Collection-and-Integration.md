@@ -159,12 +159,12 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Confidence-Based Human Escalation**: Often paired with Feedback Collection to identify when to route decisions to humans, with these escalations themselves providing feedback signals.
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Often paired with Feedback Collection to identify when to route decisions to humans, with these escalations themselves providing feedback signals.
 
-- **Interactive Refinement**: Provides a structured approach for humans to correct or improve agent outputs, generating valuable feedback data.
+- **[Interactive Refinement](Interactive-Refinement)**: Provides a structured approach for humans to correct or improve agent outputs, generating valuable feedback data.
 
-- **Reflection**: Can incorporate feedback data into the agent's self-evaluation process, enabling more informed reflection.
+- **[Reflection](Reflection)**: Can incorporate feedback data into the agent's self-evaluation process, enabling more informed reflection.
 
-- **Fallback Chains**: May be triggered by negative feedback patterns, creating alternative processing pathways when common failure modes are detected.
+- **[Fallback Chains](Fallback-Chains)**: May be triggered by negative feedback patterns, creating alternative processing pathways when common failure modes are detected.
 
-- **Process Transparency**: Supports effective feedback collection by making agent reasoning visible, allowing humans to provide more targeted and relevant feedback.
+- **[Process Transparency](Process-Transparency)**: Supports effective feedback collection by making agent reasoning visible, allowing humans to provide more targeted and relevant feedback.

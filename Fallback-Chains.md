@@ -182,16 +182,16 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Router Pattern**: Often used in conjunction with Fallback Chains to direct requests to the appropriate initial processor based on content analysis before any fallbacks are triggered.
+- **[Router Pattern](Router)**: Often used in conjunction with Fallback Chains to direct requests to the appropriate initial processor based on content analysis before any fallbacks are triggered.
 
-- **Complexity-Based Routing**: Complements Fallback Chains by proactively directing queries to appropriate processors based on complexity, while Fallback Chains handle unexpected failures.
+- **[Complexity-Based Routing](Complexity‐Based-Routing)**: Complements Fallback Chains by proactively directing queries to appropriate processors based on complexity, while Fallback Chains handle unexpected failures.
 
-- **Semantic Caching**: Can be integrated with Fallback Chains to quickly retrieve responses for similar previous requests before initiating more expensive processing.
+- **[Semantic Caching](Semantic-Caching)**: Can be integrated with Fallback Chains to quickly retrieve responses for similar previous requests before initiating more expensive processing.
 
-- **Confidence-Based Human Escalation**: Often serves as the final fallback in customer-facing applications when automated processing options are exhausted.
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Often serves as the final fallback in customer-facing applications when automated processing options are exhausted.
 
-- **Reflection Pattern**: Can enhance Fallback Chains by allowing the system to analyze why a particular processor failed before selecting the next fallback.
+- **[Reflection Pattern](Reflection)**: Can enhance Fallback Chains by allowing the system to analyze why a particular processor failed before selecting the next fallback.
 
-- **Dynamic Prompt Engineering**: May be employed between fallback steps to reformulate queries in ways better suited to alternative processors.
+- **[Dynamic Prompt Engineering](Dynamic-Prompt-Engineering)**: May be employed between fallback steps to reformulate queries in ways better suited to alternative processors.
 
-- **Graceful Degradation Pattern**: Represents a broader application of the principles behind Fallback Chains across entire systems rather than specific processing pathways.
+- **[Graceful Degradation Pattern](Graceful-Degradation)**: Represents a broader application of the principles behind Fallback Chains across entire systems rather than specific processing pathways.

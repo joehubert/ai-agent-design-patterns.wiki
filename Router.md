@@ -134,12 +134,12 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Planner**: Often works in conjunction with Router, where the Router determines the domain and the Planner creates a detailed execution strategy.
+- **[Planner](Planner)**: Often works in conjunction with Router, where the Router determines the domain and the Planner creates a detailed execution strategy.
 
-- **Fallback Chains**: Complementary pattern that provides alternative processing paths when primary routing fails.
+- **[Fallback Chains](Fallback-Chains)**: Complementary pattern that provides alternative processing paths when primary routing fails.
 
-- **Hierarchical Task Decomposition**: May be used downstream from a Router to break complex tasks into manageable sub-tasks.
+- **[Hierarchical Task Decomposition](Hierarchical-Task-Decomposition)**: May be used downstream from a Router to break complex tasks into manageable sub-tasks.
 
-- **Complexity-Based Routing**: Specialized Router variation that focuses specifically on computational complexity rather than domain or intent.
+- **[Complexity-Based Routing](Complexity‐Based-Routing)**: Specialized Router variation that focuses specifically on computational complexity rather than domain or intent.
 
-- **Multi-Agent**: Router often serves as the entry point in a Multi-Agent system, directing requests to the appropriate specialized agents.
+- **[Multi-Agent](Multi‐Agent)**: Router often serves as the entry point in a Multi-Agent system, directing requests to the appropriate specialized agents.

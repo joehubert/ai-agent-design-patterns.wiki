@@ -136,14 +136,14 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Episodic Memory**: Provides contextual information about past interactions that can inform procedure selection and adaptation.
+- **[Episodic Memory](Episodic-Memory)**: Provides contextual information about past interactions that can inform procedure selection and adaptation.
 
-- **Declarative Knowledge Bases**: Supply factual information that procedures may reference or incorporate during execution.
+- **[Declarative Knowledge Bases](Declarative-Knowledge-Bases)**: Supply factual information that procedures may reference or incorporate during execution.
 
-- **Reflection**: Helps evaluate and improve procedural approaches through introspection on their effectiveness.
+- **[Reflection](Reflection)**: Helps evaluate and improve procedural approaches through introspection on their effectiveness.
 
-- **Hierarchical Task Decomposition**: Often uses procedural memory to guide the breakdown of complex tasks.
+- **[Hierarchical Task Decomposition](Hierarchical-Task-Decomposition)**: Often uses procedural memory to guide the breakdown of complex tasks.
 
-- **Planner**: May leverage procedural memory to construct plans for complex tasks by composing stored procedures.
+- **[Planner](Planner)**: May leverage procedural memory to construct plans for complex tasks by composing stored procedures.
 
-- **Semantic Caching**: Can be used to cache the results of procedure execution for similar inputs.
+- **[Semantic Caching](Semantic-Caching)**: Can be used to cache the results of procedure execution for similar inputs.

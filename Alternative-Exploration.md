@@ -142,14 +142,14 @@ Starts with high-level alternative approaches and allows the user to drill down 
 
 ## Related Patterns
 
-- **Process Transparency**: Complements Alternative Exploration by making the entire reasoning process visible, not just the alternatives considered.
+- **[Process Transparency](Process-Transparency)**: Complements Alternative Exploration by making the entire reasoning process visible, not just the alternatives considered.
 
-- **Decision Trail Recording**: Often used alongside Alternative Exploration to document not just the alternatives considered in the moment but how the exploration of alternatives evolved over time.
+- **[Decision Trail Recording](Decision-Trail-Recording)**: Often used alongside Alternative Exploration to document not just the alternatives considered in the moment but how the exploration of alternatives evolved over time.
 
-- **Interactive Refinement**: Can be paired with Alternative Exploration to allow users to provide feedback on the alternatives presented and refine them collaboratively.
+- **[Interactive Refinement](Interactive-Refinement)**: Can be paired with Alternative Exploration to allow users to provide feedback on the alternatives presented and refine them collaboratively.
 
-- **Reflection**: Alternative Exploration can be seen as a form of externalized reflection, where the system's self-evaluation of different approaches is made explicit to users.
+- **[Reflection](Reflection)**: Alternative Exploration can be seen as a form of externalized reflection, where the system's self-evaluation of different approaches is made explicit to users.
 
-- **Chain-of-Thought Prompting**: Provides the reasoning structure that can help generate meaningful alternatives and their evaluations.
+- **[Chain-of-Thought Prompting](Chain‐of‐Thought-Prompting)**: Provides the reasoning structure that can help generate meaningful alternatives and their evaluations.
 
-- **Confidence-Based Human Escalation**: Can use the diversity and evaluation of alternatives to determine when human input might be needed.
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Can use the diversity and evaluation of alternatives to determine when human input might be needed.

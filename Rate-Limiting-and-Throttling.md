@@ -172,7 +172,7 @@ Applies different limits based on geographic regions to manage global traffic pa
 
 ## Related Patterns
 
-- **Graceful Degradation**: Works alongside rate limiting to maintain basic functionality when optimal resources are unavailable.
+- **[Graceful Degradation](Graceful-Degradation)**: Works alongside rate limiting to maintain basic functionality when optimal resources are unavailable.
 
 - **Circuit Breaker**: Complements throttling by completely stopping calls to failing services after error thresholds are reached.
 
@@ -182,4 +182,4 @@ Applies different limits based on geographic regions to manage global traffic pa
 
 - **Load Balancing**: Distributes traffic across multiple instances, working with rate limiting to optimize resource utilization.
 
-- **Caching**: Reduces the need for rate limiting by serving repeated requests without consuming processing resources.
+- **[Caching](Semantic-Caching)**: Reduces the need for rate limiting by serving repeated requests without consuming processing resources.

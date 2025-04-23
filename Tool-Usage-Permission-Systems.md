@@ -125,8 +125,8 @@ Agents earn increased tool usage privileges over time based on their demonstrate
 - **Google Cloud Vertex AI**: Implements permission boundaries for AI agents operating within enterprise environments.
 
 ## Related Patterns
-- **Sandboxing**: Often used in conjunction with permission systems to contain the effects of approved tool usage.
-- **Input/Output Filtering**: Complementary safety mechanisms that screen content before it enters or after it leaves the system.
-- **Confidence-Based Human Escalation**: Similar approach of adding human verification, but based on model confidence rather than predefined permission rules.
-- **Constitutions and Principles**: Establishes guidelines for agent behavior that inform permission decisions.
-- **Decision Trail Recording**: Works with permission systems to maintain transparent records of authorization decisions.
+- **[Sandboxing](Sandboxing)**: Often used in conjunction with permission systems to contain the effects of approved tool usage.
+- **[Input Filtering](Input-Filtering)** / **[Output Filtering](Output-Filtering)**: Complementary safety mechanisms that screen content before it enters or after it leaves the system.
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Similar approach of adding human verification, but based on model confidence rather than predefined permission rules.
+- **[Constitutions and Principles](Constitutions-and-Principles)**: Establishes guidelines for agent behavior that inform permission decisions.
+- **[Decision Trail Recording](Decision-Trail-Recording)**: Works with permission systems to maintain transparent records of authorization decisions.

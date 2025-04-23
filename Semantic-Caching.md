@@ -148,12 +148,12 @@ Instead of directly returning cached responses, uses them as context for a light
 
 ## Related Patterns
 
-- **Retrieval-Augmented Generation (RAG)**: Often combined with Semantic Caching, where cache misses trigger retrieval operations and the results are then cached for future similar queries.
+- **[Retrieval-Augmented Generation (RAG)](Retrieval‐Augmented-Generation-(RAG))**: Often combined with Semantic Caching, where cache misses trigger retrieval operations and the results are then cached for future similar queries.
 
-- **Complexity-Based Routing**: Works alongside Semantic Caching, where simple queries might be served from cache while complex ones go to more powerful models.
+- **[Complexity-Based Routing](Complexity‐Based-Routing)**: Works alongside Semantic Caching, where simple queries might be served from cache while complex ones go to more powerful models.
 
-- **Fallback Chains**: Semantic Caching can be implemented as the first step in a fallback chain, with LLM processing as a fallback when cache misses occur.
+- **[Fallback Chains](Fallback-Chains)**: Semantic Caching can be implemented as the first step in a fallback chain, with LLM processing as a fallback when cache misses occur.
 
-- **Episodic Memory**: Complements Semantic Caching by maintaining conversation history that can inform cache matching decisions with additional context.
+- **[Episodic Memory](Episodic-Memory)**: Complements Semantic Caching by maintaining conversation history that can inform cache matching decisions with additional context.
 
-- **Dynamic Prompt Engineering**: Can be applied to cache misses, optimizing the prompt before sending it to the underlying model.
+- **[Dynamic Prompt Engineering](Dynamic-Prompt-Engineering)**: Can be applied to cache misses, optimizing the prompt before sending it to the underlying model.

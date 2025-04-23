@@ -130,12 +130,12 @@ Combines automated prompt engineering with human review for high-stakes or novel
 
 ## Related Patterns
 
-- **Complexity-Based Routing**: Often used alongside Dynamic Prompt Engineering to direct requests to appropriate models after prompt optimization.
+- **[Complexity-Based Routing](Complexity‐Based-Routing)**: Often used alongside Dynamic Prompt Engineering to direct requests to appropriate models after prompt optimization.
 
-- **Semantic Caching**: Complements this pattern by storing optimized prompts and responses for similar future queries.
+- **[Semantic Caching](Semantic-Caching)**: Complements this pattern by storing optimized prompts and responses for similar future queries.
 
-- **Reflection**: Can be incorporated as a component of dynamic prompting, adding self-evaluation instructions for complex tasks.
+- **[Reflection](Reflection)**: Can be incorporated as a component of dynamic prompting, adding self-evaluation instructions for complex tasks.
 
-- **Fallback Chains**: Provides alternative paths when dynamically constructed prompts fail to produce satisfactory results.
+- **[Fallback Chains](Fallback-Chains)**: Provides alternative paths when dynamically constructed prompts fail to produce satisfactory results.
 
-- **Router**: May precede Dynamic Prompt Engineering to determine which prompt strategy to apply based on request classification.
+- **[Router](Router)**: May precede Dynamic Prompt Engineering to determine which prompt strategy to apply based on request classification.

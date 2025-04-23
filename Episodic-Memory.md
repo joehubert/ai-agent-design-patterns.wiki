@@ -141,12 +141,12 @@ To do...
 
 ## Related Patterns
 
-- **Declarative Knowledge Bases**: Often used alongside Episodic Memory to combine interaction history with structured factual knowledge.
+- **[Declarative Knowledge Bases](Declarative-Knowledge-Bases)**: Often used alongside Episodic Memory to combine interaction history with structured factual knowledge.
 
-- **Semantic Caching**: Complements Episodic Memory by optimizing repeated queries based on semantic similarity.
+- **[Semantic Caching](Semantic-Caching)**: Complements Episodic Memory by optimizing repeated queries based on semantic similarity.
 
-- **Reflection**: Frequently paired with Episodic Memory to enable the agent to review and learn from its past interactions.
+- **[Reflection](Reflection)**: Frequently paired with Episodic Memory to enable the agent to review and learn from its past interactions.
 
-- **Process Transparency**: Works with Episodic Memory to help users understand how their interaction history influences current responses.
+- **[Process Transparency](Process-Transparency)**: Works with Episodic Memory to help users understand how their interaction history influences current responses.
 
-- **Interactive Refinement**: Uses Episodic Memory to track refinement history and avoid repeating unsuccessful approaches.
+- **[Interactive Refinement](Interactive-Refinement)**: Uses Episodic Memory to track refinement history and avoid repeating unsuccessful approaches.

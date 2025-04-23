@@ -178,12 +178,12 @@ When automated content analysis encounters edge cases or ambiguous content, thes
 
 ## Related Patterns
 
-- **Graceful Degradation**: Often paired with Error Recovery to maintain functionality at reduced capability levels when full recovery isn't possible.
+- **[Graceful Degradation](Graceful-Degradation)**: Often paired with Error Recovery to maintain functionality at reduced capability levels when full recovery isn't possible.
 
-- **Fallback Chains**: Provides the structural framework for implementing progressive recovery strategies across multiple alternate pathways.
+- **[Fallback Chains](Fallback-Chains)**: Provides the structural framework for implementing progressive recovery strategies across multiple alternate pathways.
 
-- **Confidence-Based Human Escalation**: Offers a specific recovery pathway for scenarios where automated approaches have low confidence.
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Offers a specific recovery pathway for scenarios where automated approaches have low confidence.
 
-- **Reflection**: Enhances error recovery by enabling agents to analyze their own failures and adjust recovery approaches accordingly.
+- **[Reflection](Reflection)**: Enhances error recovery by enabling agents to analyze their own failures and adjust recovery approaches accordingly.
 
-- **Hierarchical Task Decomposition**: Supports partial success strategies by providing frameworks to complete portions of tasks even when others fail.
+- **[Hierarchical Task Decomposition](Hierarchical-Task-Decomposition)**: Supports partial success strategies by providing frameworks to complete portions of tasks even when others fail.

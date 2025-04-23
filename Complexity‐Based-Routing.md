@@ -166,14 +166,14 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Router Pattern**: A more general pattern for directing requests based on various criteria, of which complexity is just one possible factor.
+- **[Router Pattern](Router)**: A more general pattern for directing requests based on various criteria, of which complexity is just one possible factor.
 
-- **Fallback Chains**: Often implemented alongside Complexity-Based Routing to handle cases where the initially selected model fails to provide an adequate response.
+- **[Fallback Chains](Fallback-Chains)**: Often implemented alongside Complexity-Based Routing to handle cases where the initially selected model fails to provide an adequate response.
 
-- **Semantic Caching**: Frequently combined with Complexity-Based Routing to avoid recomputing responses for similar queries.
+- **[Semantic Caching](Semantic-Caching)**: Frequently combined with Complexity-Based Routing to avoid recomputing responses for similar queries.
 
-- **Dynamic Prompt Engineering**: Can enhance the effectiveness of different model tiers by optimizing the prompt format for each specific model.
+- **[Dynamic Prompt Engineering](Dynamic-Prompt-Engineering)**: Can enhance the effectiveness of different model tiers by optimizing the prompt format for each specific model.
 
-- **Hierarchical Task Decomposition**: May use Complexity-Based Routing to assign different sub-tasks to appropriate model tiers based on the complexity of each sub-task.
+- **[Hierarchical Task Decomposition](Hierarchical-Task-Decomposition)**: May use Complexity-Based Routing to assign different sub-tasks to appropriate model tiers based on the complexity of each sub-task.
 
-- **Confidence-Based Human Escalation**: Similar conceptual approach but escalates to humans rather than more powerful models when confidence is low.
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Similar conceptual approach but escalates to humans rather than more powerful models when confidence is low.

@@ -134,10 +134,10 @@ Systems or applications where this pattern has been successfully applied:
 ## Related Patterns
 Other patterns that:
 
-- **Process Transparency**: Complements Decision Trail Recording by making agent reasoning visible during execution rather than after the fact
-- **Alternative Exploration**: Often uses Decision Trail Recording to document the alternatives considered
-- **Reflection**: May incorporate decision trails as input to self-evaluation processes
-- **Chain-of-Thought Prompting**: Produces intermediate reasoning steps that can feed into decision trails
-- **Confidence-Based Human Escalation**: Uses decision trails to explain to humans why escalation occurred
-- **Workflow Management**: Often incorporates decision trails to document workflow execution
-- **Constitutions and Principles**: May reference decision trails to verify adherence to defined principles
+- **[Process Transparency](Process-Transparency)**: Complements Decision Trail Recording by making agent reasoning visible during execution rather than after the fact
+- **[Alternative Exploration](Alternative-Exploration)**: Often uses Decision Trail Recording to document the alternatives considered
+- **[Reflection](Reflection)**: May incorporate decision trails as input to self-evaluation processes
+- **[Chain-of-Thought Prompting](Chain‐of‐Thought-Prompting)**: Produces intermediate reasoning steps that can feed into decision trails
+- **[Confidence-Based Human Escalation](Confidence‐Based-Human-Escalation)**: Uses decision trails to explain to humans why escalation occurred
+- **[Workflow Management](Workflow-Management)**: Often incorporates decision trails to document workflow execution
+- **[Constitutions and Principles](Constitutions-and-Principles)**: May reference decision trails to verify adherence to defined principles

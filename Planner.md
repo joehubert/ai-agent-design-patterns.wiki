@@ -137,16 +137,16 @@ To do...
 - **Anthropic's Constitutional AI**: Uses planning to ensure that responses to complex queries follow a structured approach that adheres to defined principles.
 
 ## Related Patterns
-- **Hierarchical Task Decomposition**: An extension of the Planner pattern that focuses specifically on creating nested layers of tasks and subtasks.
+- **[Hierarchical Task Decomposition](Hierarchical-Task-Decomposition)**: An extension of the Planner pattern that focuses specifically on creating nested layers of tasks and subtasks.
 
-- **Chain-of-Thought Prompting**: Often used within planners to encourage explicit reasoning about task decomposition and sequencing.
+- **[Chain-of-Thought Prompting](Chain‐of‐Thought-Prompting)**: Often used within planners to encourage explicit reasoning about task decomposition and sequencing.
 
-- **ReAct**: Combines planning with execution in a tight loop, where planning and acting alternate throughout the problem-solving process.
+- **[ReAct](ReAct-(Reasoning---Acting))**: Combines planning with execution in a tight loop, where planning and acting alternate throughout the problem-solving process.
 
-- **Router**: Often works with Planners by directing requests to appropriate planning agents based on task type.
+- **[Router](Router)**: Often works with Planners by directing requests to appropriate planning agents based on task type.
 
-- **Tool Use**: Planning frequently involves determining which tools to use for which subtasks and in what sequence.
+- **[Tool Use](Tool-Use)**: Planning frequently involves determining which tools to use for which subtasks and in what sequence.
 
-- **Reflection**: Planners can incorporate reflection steps to evaluate and refine plans before and during execution.
+- **[Reflection](Reflection)**: Planners can incorporate reflection steps to evaluate and refine plans before and during execution.
 
-- **Multi-Agent**: Planners often coordinate multiple specialized agents, assigning subtasks based on agent capabilities.
+- **[Multi-Agent](Multi‐Agent)**: Planners often coordinate multiple specialized agents, assigning subtasks based on agent capabilities.
