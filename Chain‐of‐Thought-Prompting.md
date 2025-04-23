@@ -35,7 +35,60 @@ When to use this pattern:
 - For knowledge-intensive tasks requiring fact integration
 
 ## Structure
-To do...
+### Component Diagram
+``` mermaid
+graph TD
+    subgraph "Chain-of-Thought Pattern"
+        A[Task Prompt] --> B[Reasoning Directive]
+        B --> C[LLM Agent]
+        D[Few-Shot Examples] -.-> C
+        C --> E[Reasoning Steps]
+        E --> F[Intermediate Conclusions]
+        F --> G[Final Response]
+    end
+    
+    classDef component fill:#f9f9f9,stroke:#333,stroke-width:1px;
+    classDef input fill:#d4f1f9,stroke:#333,stroke-width:1px;
+    classDef output fill:#d5e8d4,stroke:#333,stroke-width:1px;
+    classDef optional fill:#f8cecc,stroke:#333,stroke-width:1px,stroke-dasharray: 5 5;
+    
+    class A,B input;
+    class C component;
+    class D optional;
+    class E,F component;
+    class G output;
+```
+
+### Sequence Diagram
+``` mermaid
+sequenceDiagram
+    participant User
+    participant System
+    participant LLM
+    
+    User->>System: Submit complex problem
+    System->>LLM: Forward task prompt + reasoning directive
+    
+    opt Few-Shot Mode
+        System->>LLM: Include reasoning examples
+    end
+    
+    LLM->>LLM: Generate reasoning step 1
+    LLM->>System: Output reasoning step 1
+    
+    LLM->>LLM: Generate reasoning step 2
+    LLM->>System: Output reasoning step 2
+    
+    LLM->>LLM: Generate reasoning step n
+    LLM->>System: Output reasoning step n
+    
+    LLM->>LLM: Formulate intermediate conclusions
+    
+    LLM->>LLM: Derive final response
+    LLM->>System: Output final response
+    
+    System->>User: Present complete reasoning chain and solution
+```
 
 ## Components
 The key elements participating in the pattern:
