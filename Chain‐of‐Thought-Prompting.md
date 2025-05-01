@@ -158,7 +158,7 @@ Guidelines for implementing the pattern:
    - Failing to adjust the verbosity based on task complexity
 
 ## Code Examples
-To do...
+[Go to repo...](../tree/main/core-processing/chain-of-thought-prompting)
 
 ## Variations
 
