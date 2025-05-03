@@ -3,7 +3,7 @@
 # Overview
 
 # Patterns
-[Confidence-Based Human Escalation](Confidence-Based-Human-Escalation)
+[Confidence-Based Human Escalation](Confidence%E2%80%90Based-Human-Escalation)
 
 [Interactive Refinement](Interactive-Refinement)
 
